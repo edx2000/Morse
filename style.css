@@ -1,0 +1,18 @@
+.enter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#displayer {
+    font-size: 20px;
+    color: black;
+    text-align: center;
+}
+body {
+    background-color: cadetblue;
+}
+#readme{
+    font-size: 10px;
+}
